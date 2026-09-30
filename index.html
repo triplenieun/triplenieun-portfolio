@@ -25,6 +25,7 @@
 
     <aside class="side-nav" aria-label="Section navigation">
       <nav class="side-nav-links">
+        <span class="nav-indicator" aria-hidden="true"></span>
         <a href="#home" class="nav-link is-active">
           <span class="nav-icon nav-icon-home" aria-hidden="true"></span>
           <span class="nav-text" data-nav="home"></span>
@@ -561,6 +562,10 @@
           }
         });
 
+        if (typeof requestNavIndicatorUpdate === "function" && navIndicator) {
+          requestNavIndicatorUpdate();
+        }
+
         if (
           syncHash &&
           !document.body.classList.contains("project-detail-open") &&
@@ -716,6 +721,77 @@
         setActiveLink(targetId);
         scrollToSection(targetId, "auto");
       });
+
+      const navLinksContainer = document.querySelector(".side-nav-links");
+      const navIndicator = document.querySelector(".nav-indicator");
+      let navIndicatorFrameId = null;
+
+      function getNavIndicatorPoint(index) {
+        const link = navLinks[index];
+        if (!link) return null;
+
+        if (isDesktopFullPageEnabled()) {
+          return {
+            x: 0,
+            y: link.offsetTop + link.offsetHeight / 2 - navIndicator.offsetHeight / 2,
+          };
+        }
+
+        return {
+          x: link.offsetLeft + link.offsetWidth / 2 - navIndicator.offsetWidth / 2,
+          y: link.offsetTop + link.offsetHeight + 5,
+        };
+      }
+
+      function getScrollSectionProgress() {
+        const scrollTop = pageShell.scrollTop;
+        const offsets = sectionSequence.map((section) => section.offsetTop);
+        const lastIndex = offsets.length - 1;
+
+        if (lastIndex <= 0 || scrollTop <= offsets[0]) return 0;
+        if (scrollTop >= offsets[lastIndex]) return lastIndex;
+
+        for (let i = 0; i < lastIndex; i += 1) {
+          if (scrollTop < offsets[i + 1]) {
+            const span = offsets[i + 1] - offsets[i] || 1;
+            return i + (scrollTop - offsets[i]) / span;
+          }
+        }
+
+        return lastIndex;
+      }
+
+      function updateNavIndicator() {
+        navIndicatorFrameId = null;
+        if (!navIndicator) return;
+
+        const syncWithScroll = isDesktopFullPageEnabled();
+        navLinksContainer.classList.toggle("is-scroll-synced", syncWithScroll);
+
+        const progress = syncWithScroll ? getScrollSectionProgress() : getActiveSectionIndex();
+        const fromIndex = Math.floor(progress);
+        const toIndex = Math.min(fromIndex + 1, navLinks.length - 1);
+        const ratio = progress - fromIndex;
+        const from = getNavIndicatorPoint(fromIndex);
+        const to = getNavIndicatorPoint(toIndex) || from;
+        if (!from) return;
+
+        const x = from.x + (to.x - from.x) * ratio;
+        const y = from.y + (to.y - from.y) * ratio;
+        navIndicator.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+        navIndicator.classList.add("is-ready");
+      }
+
+      function requestNavIndicatorUpdate() {
+        if (navIndicatorFrameId !== null) return;
+        navIndicatorFrameId = requestAnimationFrame(updateNavIndicator);
+      }
+
+      pageShell.addEventListener("scroll", requestNavIndicatorUpdate, { passive: true });
+      window.addEventListener("resize", requestNavIndicatorUpdate);
+      if ("ResizeObserver" in window) {
+        new ResizeObserver(requestNavIndicatorUpdate).observe(navLinksContainer);
+      }
 
       const sectionObserver = new IntersectionObserver(
         (entries) => {
