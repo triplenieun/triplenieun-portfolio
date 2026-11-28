@@ -13,3 +13,13 @@ todo.txt
 .DS_Store
 Thumbs.db
 EDITING_GUIDE.md
+
+# Local backups, project records and presentation sources
+/.local-backups/
+/SDP/
+/assets/projects/eyesonu/
+/outputs/
+/.agents/skills/paperlogy-ppt/
+/Claude outputs/
+/PORTFOLIO_CONTENT_INTAKE.md
+/PORTFOLIO_GUIDE_REVIEW.md
