@@ -11,10 +11,10 @@
 .bar-inner {
   max-width: 1440px;
   margin: auto;
-  padding-inline: clamp(16px, 5.56vw, 80px);
+  padding-inline: clamp(16px, 5.56 * var(--viewport-width-unit), 80px);
   display: flex;
   align-items: center;
-  gap: clamp(12px, 2.2vw, 32px);
+  gap: clamp(12px, 2.2 * var(--viewport-width-unit), 32px);
 }
 .bar-inner a, .bar-inner button {
   display: inline-flex;
@@ -23,7 +23,7 @@
   text-decoration: none;
 }
 .site-name { margin-inline-end: auto; font-weight: 700; color: var(--white); }
-.chapter-links { display: flex; gap: clamp(12px, 1.8vw, 26px); }
+.chapter-links { display: flex; gap: clamp(12px, 1.8 * var(--viewport-width-unit), 26px); }
 .bar-inner a[aria-current] { color: var(--accent); text-decoration: underline; text-underline-offset: 5px; }
 .page-bar button:disabled { opacity: .38; }
 .page-bar .bar-inner { justify-content: flex-end; }
@@ -33,19 +33,19 @@
 .contact-list { list-style: none; padding: 0; }
 .contact-list a { display: block; padding: 14px 0; }
 .modal-head button { min-height: 44px; }
-.skills-experience > h2 { font-size: clamp(35px, 4.16vw, 60px); line-height: 1.14; letter-spacing: -.052em; }
-.skills-experience .timeline { margin-top: clamp(18px, 2.5vw, 30px); }
+.skills-experience > h2 { font-size: clamp(35px, 4.16 * var(--viewport-width-unit), 60px); line-height: 1.14; letter-spacing: -.052em; }
+.skills-experience .timeline { margin-top: clamp(18px, 2.5 * var(--viewport-width-unit), 30px); }
 .timeline { margin: 0; padding: 0; list-style: none; border-bottom: 1px solid var(--rule); }
 .timeline li { display: grid; grid-template-columns: minmax(138px, .6fr) 2fr; gap: 20px; border-top: 1px solid var(--rule); padding: 20px 0; }
 .timeline li > span { color: var(--accent); font-size: var(--portfolio-small); font-variant-numeric: tabular-nums; }
 .timeline h3, .comparison h2 { font-size: var(--portfolio-subhead); }
-.project-index { list-style: none; margin: clamp(14px, 2.5vh, 28px) 0 0; padding: 0; border-bottom: 1px solid var(--rule); }
+.project-index { list-style: none; margin: clamp(14px, 2.5 * var(--viewport-height-unit), 28px) 0 0; padding: 0; border-bottom: 1px solid var(--rule); }
 .project-index li { border-top: 1px solid var(--rule); }
 .project-index a {
-  display: grid; grid-template-columns: clamp(115px, 12vw, 165px) minmax(160px, .46fr) 1fr;
-  gap: clamp(16px, 3vw, 40px); align-items: center; padding-block: clamp(6px, 1.2vh, 14px); text-decoration: none;
+  display: grid; grid-template-columns: clamp(115px, 12 * var(--viewport-width-unit), 165px) minmax(160px, .46fr) 1fr;
+  gap: clamp(16px, 3 * var(--viewport-width-unit), 40px); align-items: center; padding-block: clamp(6px, 1.2 * var(--viewport-height-unit), 14px); text-decoration: none;
 }
-.project-index img { width: 100%; height: clamp(48px, 8.5vh, 90px); object-fit: cover; }
+.project-index img { width: 100%; height: clamp(48px, 8.5 * var(--viewport-height-unit), 90px); object-fit: cover; }
 .project-index .room-preview { object-position: 50% 69%; }
 .project-index .drawing-preview { object-fit: contain; background: #eee; }
 .project-index strong { font-size: var(--portfolio-subhead); }
@@ -56,22 +56,22 @@
 .timeline p, .comparison p { margin-top: 6px; color: var(--sub); line-height: 1.5; font-size: var(--portfolio-body); }
 .comparison { padding-block: 18px; border-block: 1px solid var(--rule); }
 .comparison dl { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 28px 0; }
-.comparison dd { margin: 6px 0; font-size: clamp(32px, 4.2vw, 60px); font-weight: 700; line-height: 1.12; letter-spacing: -.045em; }
+.comparison dd { margin: 6px 0; font-size: clamp(32px, 4.2 * var(--viewport-width-unit), 60px); font-weight: 700; line-height: 1.12; letter-spacing: -.045em; }
 .comparison dl > div:last-child dd { color: var(--accent); }
 .comparison dd span, .comparison small, .comparison p { font-size: var(--portfolio-small); }
 .comparison dd small { display: block; margin-top: 8px; font-weight: 500; letter-spacing: 0; color: var(--sub); }
-.drawing-capture img { max-height: min(62svh, 610px); width: auto; max-width: 100%; margin-inline: auto; object-fit: contain; }
+.drawing-capture img { max-height: min(62 * var(--small-viewport-height-unit), 610px); width: auto; max-width: 100%; margin-inline: auto; object-fit: contain; }
 .drawing-capture { width: fit-content; max-width: 100%; margin-inline: auto; }
-#drawing-1 .drawing-capture img { width: auto; max-height: min(65svh, 650px); }
+#drawing-1 .drawing-capture img { width: auto; max-height: min(65 * var(--small-viewport-height-unit), 650px); }
 #yeodam-1 .yeodam-media { display: grid; grid-template-columns: 1fr; gap: 16px; justify-items: center; }
-#yeodam-1 .capture img { width: auto; max-height: clamp(180px, 28svh, 320px); }
+#yeodam-1 .capture img { width: auto; max-height: clamp(180px, 28 * var(--small-viewport-height-unit), 320px); }
 @media screen {
   body { padding-block: 49px calc(49px + env(safe-area-inset-bottom)); }
-  .deck { min-height: calc(100svh - 98px - env(safe-area-inset-bottom)); }
-  .deck[data-current="cover"] .cover-credentials { padding-block-start: clamp(26px, 12svh, 140px); }
+  .deck { min-height: calc(100 * var(--small-viewport-height-unit) - 98px - env(safe-area-inset-bottom)); }
+  .deck[data-current="cover"] .cover-credentials { padding-block-start: clamp(26px, 12 * var(--small-viewport-height-unit), 140px); }
   html { scroll-padding-block: 60px; }
 }
-@media (max-width: 800px) {
+@container portfolio-viewport (width <= 800px) {
   .chapter-links { display: none; }
   body:has(.deck[data-current="cover"]) .site-bar { position: relative; }
   body:has(.deck[data-current="cover"]) { padding-top: 0; }
@@ -81,12 +81,12 @@
     border-top: 1px solid var(--rule); font-size: 14px;
   }
 }
-@media (max-width: 740px) {
+@container portfolio-viewport (width <= 740px) {
   .project-index a { grid-template-columns: 90px 1fr; gap: 5px 16px; padding-block: 15px; }
   .project-index img { grid-row: span 2; height: 76px; }
   .project-index span { grid-column: 2; }
 }
-@media (max-width: 520px) {
+@container portfolio-viewport (width <= 520px) {
   .timeline li { grid-template-columns: 1fr; gap: 6px; padding-block: 14px; }
 }
 @media print {

@@ -9,6 +9,37 @@ const projects = Object.fromEntries(slides.filter(slide => slide.dataset.step ==
   .map(slide => [slide.dataset.project, slide.querySelector('h1').textContent]));
 let position = -1;
 
+function initializeDisplayScale() {
+  // Chromium exposes the Windows display width independently of browser zoom.
+  const browser = navigator.userAgentData;
+  const isWindowsChromium = browser
+    ? browser.platform === 'Windows' && !browser.mobile &&
+      browser.brands.some(({brand}) => brand === 'Chromium')
+    : navigator.userAgent.includes('Windows') && /\b(?:Chrome|Edg)\//.test(navigator.userAgent);
+  if (!isWindowsChromium || !CSS.supports('zoom', '1') || !CSS.supports('container-type', 'size')) return;
+
+  const root = document.documentElement;
+  const referenceWidth = 1920;
+
+  function updateDisplayScale() {
+    const width = window.screen.width;
+    const scale = width > 0 ? Math.min(1.5, Math.max(0.75, width / referenceWidth)) : 1;
+    root.style.setProperty('--portfolio-display-scale', scale);
+  }
+
+  function watchResolution() {
+    const resolution = window.matchMedia(`(resolution: ${window.devicePixelRatio}dppx)`);
+    resolution.addEventListener('change', () => {
+      updateDisplayScale();
+      watchResolution();
+    }, {once:true});
+  }
+
+  updateDisplayScale();
+  window.addEventListener('resize', updateDisplayScale);
+  watchResolution();
+}
+
 function move(index) {
   const slide = slides[index];
   if (slide && location.hash !== '#' + slide.id) location.hash = slide.id;
@@ -154,4 +185,5 @@ surface.addEventListener('touchend', event => {
   }
   start = null;
 }, {passive:true});
+initializeDisplayScale();
 syncPage();
