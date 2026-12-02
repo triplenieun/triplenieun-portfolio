@@ -281,6 +281,15 @@ dialog::backdrop { background:#000a }
 .case-page .project-label { color:var(--sub) }
 .case-copy { display:grid; gap:clamp(17px,2.6 * var(--viewport-height-unit),29px); }
 .case-copy h2 { margin:0 0 6px; color:var(--accent) }
+.case-copy strong {
+  padding:.02em .12em;
+  color:#f6ffff;
+  background:#285457;
+  border-radius:.13em;
+  font-weight:700;
+  -webkit-box-decoration-break:clone;
+  box-decoration-break:clone;
+}
 .case-material { display:grid; gap:clamp(14px,2.8 * var(--viewport-height-unit),28px); min-width:0; }
 .case-material .proof { grid-column:auto; grid-row:auto; }
 .case-material .capture img { width:100%; height:auto; max-height:calc(49 * var(--viewport-height-unit)); object-fit:contain; object-position:center top }
