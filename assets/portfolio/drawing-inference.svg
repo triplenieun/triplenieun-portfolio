@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="780" viewBox="-12 169 1600 780" role="img" aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">획 좌표 전처리와 낙서 인식 응답 예시</title>
+  <desc id="desc">한 획이 끝나면 그림판이 누적 좌표를 전송합니다. 같은 획의 점을 이어 만든 64×64 이진 이미지를 PyTorch 모델이 분류하고, 그림판은 상위 5개 후보와 확률을 표시합니다.</desc>
+  <rect x="-12" y="169" width="1600" height="780" fill="#101011"/>
+  <g transform="matrix(1, 0, 0, 1, 100, 198)" opacity="1"><path stroke-width="5" d="M 0 0 L 264 0 L 264 168 L 0 168 Z" fill="none" stroke="#9398b0"/></g>
+  <g transform="matrix(1, 0, 0, 1, 158, 212)" opacity="1"><path stroke-width="10" d="M 72.5 0 L 94.8501 43.0555 L 144.8263 49.9598 L 108.6632 83.4738 L 117.2001 130.7963 L 72.5 108.4537 L 27.7999 130.7963 L 36.3368 83.4738 L 0.1737 49.9598 L 50.1499 43.0555 Z" fill="none" stroke="#ffc034"/></g>
+  <g transform="matrix(1, 0, 0, 1, 708, 272)" opacity="0.01"><path fill="#f2f2f2" d="M 0 0 L 16 0 L 16 20 L 0 20 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 937, 272)" opacity="0.01"><path fill="#f2f2f2" d="M 0 0 L 12 0 L 12 20 L 0 20 Z"/></g>
+  <g transform="matrix(0.5007, -0.8656, 0.8656, 0.5007, 743.4031, 328.4979)" opacity="1"><path fill="#f2f2f2" d="M 0 0 L 117.8346 0 L 117.8346 6 L 0 6 Z"/></g>
+  <g transform="matrix(0.5633, 0.8262, -0.8262, 0.5633, 807.4787, 226.31)" opacity="1"><path fill="#f2f2f2" d="M 0 0 L 106.5082 0 L 106.5082 6 L 0 6 Z"/></g>
+  <g transform="matrix(0.5812, -0.8137, 0.8137, 0.5812, 862.5588, 314.2563)" opacity="1"><path fill="#f2f2f2" d="M 0 0 L 77.4209 0 L 77.4209 6 L 0 6 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 732, 316)" opacity="1"><path fill="#f2f2f2" d="M 0 14 C 0 6.268 6.268 0 14 0 C 21.732 0 28 6.268 28 14 C 28 21.732 21.732 28 14 28 C 6.268 28 0 21.732 0 14"/></g>
+  <g transform="matrix(1, 0, 0, 1, 791, 214)" opacity="1"><path fill="#f2f2f2" d="M 0 14 C 0 6.268 6.268 0 14 0 C 21.732 0 28 6.268 28 14 C 28 21.732 21.732 28 14 28 C 6.268 28 0 21.732 0 14"/></g>
+  <g transform="matrix(1, 0, 0, 1, 851, 302)" opacity="1"><path fill="#f2f2f2" d="M 0 14 C 0 6.268 6.268 0 14 0 C 21.732 0 28 6.268 28 14 C 28 21.732 21.732 28 14 28 C 6.268 28 0 21.732 0 14"/></g>
+  <g transform="matrix(1, 0, 0, 1, 896, 239)" opacity="1"><path fill="#f2f2f2" d="M 0 14 C 0 6.268 6.268 0 14 0 C 21.732 0 28 6.268 28 14 C 28 21.732 21.732 28 14 28 C 6.268 28 0 21.732 0 14"/></g>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" opacity="1"><g transform="scale(1)"><defs><clipPath id="_export_2_r_2k__shape_IxlUecM9H1NPa0dMgQ--8_clip"><path d="M 263.736 182 L 808.016 182 L 808.016 383 L 263.736 383 Z"/></clipPath></defs><g fill="none" stroke="#f2f2f2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" pointer-events="none"><g style="clip-path: url(&quot;#_export_2_r_2k__shape_IxlUecM9H1NPa0dMgQ--8_clip&quot;);"><rect x="263.736" y="182" width="544.28" height="201" opacity="0"/><path stroke-width="5" d="M 363.736 282 L 708.016 282"/></g><path d="M 695.0256189432334 274.5 L 708.016 282 L 695.0256189432334 289.5"/></g></g></g>
+  <g transform="matrix(1, 0, 0, 1, 1240, 197)" opacity="1"><path stroke-width="3.5" d="M 0 0 L 170 0 L 170 170 L 0 170 Z" fill="none" stroke="#9398b0"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1261.25, 197)" opacity="0.42"><path fill="#9398b0" d="M 0 0 L 2 0 L 2 170 L 0 170 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1240, 218.25)" opacity="0.42"><path fill="#9398b0" d="M 0 0 L 170 0 L 170 2 L 0 2 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1282.5, 197)" opacity="0.42"><path fill="#9398b0" d="M 0 0 L 2 0 L 2 170 L 0 170 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1240, 239.5)" opacity="0.42"><path fill="#9398b0" d="M 0 0 L 170 0 L 170 2 L 0 2 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1303.75, 197)" opacity="0.42"><path fill="#9398b0" d="M 0 0 L 2 0 L 2 170 L 0 170 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1240, 260.75)" opacity="0.42"><path fill="#9398b0" d="M 0 0 L 170 0 L 170 2 L 0 2 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1325, 197)" opacity="0.42"><path fill="#9398b0" d="M 0 0 L 2 0 L 2 170 L 0 170 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1240, 282)" opacity="0.42"><path fill="#9398b0" d="M 0 0 L 170 0 L 170 2 L 0 2 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1346.25, 197)" opacity="0.42"><path fill="#9398b0" d="M 0 0 L 2 0 L 2 170 L 0 170 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1240, 303.25)" opacity="0.42"><path fill="#9398b0" d="M 0 0 L 170 0 L 170 2 L 0 2 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1367.5, 197)" opacity="0.42"><path fill="#9398b0" d="M 0 0 L 2 0 L 2 170 L 0 170 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1240, 324.5)" opacity="0.42"><path fill="#9398b0" d="M 0 0 L 170 0 L 170 2 L 0 2 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1388.75, 197)" opacity="0.42"><path fill="#9398b0" d="M 0 0 L 2 0 L 2 170 L 0 170 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1240, 345.75)" opacity="0.42"><path fill="#9398b0" d="M 0 0 L 170 0 L 170 2 L 0 2 Z"/></g>
+  <g transform="matrix(1, 0, 0, 1, 1252, 213)" opacity="1"><path stroke-width="10" d="M 73 0 L 95.5042 42.7293 L 145.8251 49.5813 L 109.4126 82.8414 L 118.0084 129.8055 L 73 107.632 L 27.9916 129.8055 L 36.5874 82.8414 L 0.1749 49.5813 L 50.4958 42.7293 Z" fill="none" stroke="#f2f2f2"/></g>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" opacity="1"><g transform="scale(1)"><defs><clipPath id="_export_2_r_2k__shape_5testcDNKZUNinRg5hYBg_clip"><path d="M 848.988 182 L 1340.17 182 L 1340.17 383 L 848.988 383 Z"/></clipPath></defs><g fill="none" stroke="#f2f2f2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" pointer-events="none"><g style="clip-path: url(&quot;#_export_2_r_2k__shape_5testcDNKZUNinRg5hYBg_clip&quot;);"><rect x="848.988" y="182" width="491.182" height="201" opacity="0"/><path stroke-width="5" d="M 948.988 282 L 1240.17 282"/></g><path d="M 1227.1796189432334 274.5 L 1240.17 282 L 1227.1796189432334 289.5"/></g></g></g>
+  <g transform="matrix(1, 0, 0, 1, 1269, 568)" opacity="1"><image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjRUU0QzJDIiBkPSJNMTAwLjEgMzguM2wtOS4yIDkuMmMxNS4xIDE1LjEgMTUuMSAzOS40IDAgNTQuMy0xNS4xIDE1LjEtMzkuNCAxNS4xLTU0LjMgMC0xNS4xLTE1LjEtMTUuMS0zOS40IDAtNTQuM2wyNC0yNCAzLjQtMy40VjJMMjcuOCAzOC4yQzcuNyA1OC4zIDcuNyA5MC44IDI3LjggMTExczUyLjYgMjAuMSA3Mi40IDBjMjAuMS0yMC4yIDIwLjEtNTIuNS0uMS03Mi43eiIvPjxjaXJjbGUgZmlsbD0iI0VFNEMyQyIgdHJhbnNmb3JtPSJyb3RhdGUoLTg4LjkzOSA4Mi4wNjkgMjkuMzk4KSBzY2FsZSguOTk5OTcpIiBjeD0iODIuMSIgY3k9IjI5LjQiIHI9IjYuNyIvPjwvc3ZnPg==" width="112" height="112" aria-label=""/></g>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" opacity="1"><g transform="scale(1)"><defs><clipPath id="_export_2_r_2k__shape_sHWctaTSJTDwz4zsWA5hJ_clip"><path d="M 1224.0625 349.1915 L 1425.0625 349.1915 L 1425.0625 668.112 L 1224.0625 668.112 Z"/></clipPath></defs><g fill="none" stroke="#f2f2f2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" pointer-events="none"><g style="clip-path: url(&quot;#_export_2_r_2k__shape_sHWctaTSJTDwz4zsWA5hJ_clip&quot;);"><rect x="1224.0625" y="349.1915" width="201" height="318.9205" opacity="0"/><path stroke-width="5" d="M 1324.0625 449.1915 L 1325 568.112"/></g><path d="M 1332.3973615342027 555.0628987921658 L 1325 568.112 L 1317.3978276245628 555.1811463864855"/></g></g></g>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" opacity="1"><g transform="scale(1)"><defs><clipPath id="_export_2_r_2k__shape_7ufPk5-yaNgOkrxpgyo1T_clip"><path d="M 347.6393 524 L 1369.112 524 L 1369.112 725 L 347.6393 725 Z"/></clipPath></defs><g fill="none" stroke="#f2f2f2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" pointer-events="none"><g style="clip-path: url(&quot;#_export_2_r_2k__shape_7ufPk5-yaNgOkrxpgyo1T_clip&quot;);"><rect x="347.6393" y="524" width="1021.4727" height="201" opacity="0"/><path stroke-width="5" d="M 1269.112 624 L 447.6393 624"/></g><path d="M 460.6296778610061 631.5 L 447.6392968042395 624 L 460.6296778610061 616.5"/></g></g></g>
+  <g font-family="Pretendard, Segoe UI, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+    <text x="542.16" y="246.12" text-anchor="middle" font-size="40.33" font-weight="700" fill="#4dabf7">POST /upload</text>
+    <text x="537.70" y="336.91" text-anchor="middle" font-size="33.76" font-weight="500" fill="#f2f2f2">누적 좌표 · JSON</text>
+    <text x="231.00" y="436.02" text-anchor="middle" font-size="45.78" font-weight="700" fill="#f2f2f2">Canvas</text>
+    <text x="827.09" y="435.64" text-anchor="middle" font-size="44.69" font-weight="700" fill="#f2f2f2">획 재구성</text>
+    <text x="1324.06" y="434.88" text-anchor="middle" font-size="42.51" font-weight="700" fill="#40c057">64 × 64 이진 이미지</text>
+    <text x="231.78" y="491.92" text-anchor="middle" font-size="36.92" font-weight="500" fill="#4dabf7">획이 끝날 때마다 전송</text>
+    <text x="827.94" y="491.55" text-anchor="middle" font-size="35.87" font-weight="500" fill="#f2f2f2">같은 획의 점을 연결</text>
+    <text x="226.17" y="617.43" text-anchor="middle" font-size="59.95" font-weight="700" fill="#f2f2f2">별 98.415%</text>
+    <text x="226.17" y="677.35" text-anchor="middle" font-size="40.48" font-weight="700" fill="#f2f2f2">원 1.05%</text>
+    <text x="571.09" y="673.64" text-anchor="start" font-size="33.76" font-weight="500" fill="#f2f2f2">JSON 응답(Top-5 클래스명과 확률)</text>
+    <text x="1324.81" y="736.40" text-anchor="middle" font-size="46.87" font-weight="700" fill="#f2f2f2">PyTorch</text>
+    <text x="226.17" y="729.81" text-anchor="middle" font-size="40.48" font-weight="700" fill="#f2f2f2">배 0.31%</text>
+    <text x="227.27" y="776.83" text-anchor="middle" font-size="40.48" font-weight="700" fill="#f2f2f2">…</text>
+    <text x="1324.88" y="790.97" text-anchor="middle" font-size="37.06" font-weight="700" fill="#f76707">SE-ResNet152</text>
+    <text x="227.27" y="828.83" text-anchor="middle" font-size="39.18" font-weight="500" fill="#f2f2f2">…</text>
+    <text x="225.51" y="904.68" text-anchor="middle" font-size="45.78" font-weight="700" fill="#f2f2f2">그림판에 표시</text>
+  </g>
+</svg>

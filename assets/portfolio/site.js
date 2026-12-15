@@ -141,7 +141,9 @@ for (const button of document.querySelectorAll('.enlarge')) {
     lightbox.querySelector('h2').textContent = button.closest('figure').querySelector('figcaption strong').textContent;
     lightbox.showModal();
     if (diagram) {
-      enlargedDiagram.scrollLeft = enlargedDiagram.scrollWidth * 0.36 - enlargedDiagram.clientWidth / 2;
+      enlargedDiagram.scrollLeft = diagram.matches('.keyfin-art, .drawing-art')
+        ? 0
+        : enlargedDiagram.scrollWidth * 0.36 - enlargedDiagram.clientWidth / 2;
       enlargedDiagram.scrollTop = 0;
     }
   });

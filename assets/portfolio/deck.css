@@ -460,19 +460,19 @@ main .slide :is(.front-stack,.project-stack li,.overview-period,.overview-period
 
 
 #skills {
-  grid-template-columns:minmax(0,.82fr) minmax(0,1.4fr);
-  column-gap:clamp(28px,5 * var(--viewport-width-unit),70px);
+  grid-template-columns:minmax(0,0.7fr) minmax(0,1.3fr);
+  column-gap:clamp(28px,4 * var(--viewport-width-unit),65px);
 }
 #skills .front-skills-grid { padding-block-start:clamp(43px,5.6 * var(--viewport-width-unit),78px) }
 .stack-ratings {
-  width:min(100%,410px); margin-block-start:clamp(18px,2.5 * var(--viewport-width-unit),30px);
+  width:100%; margin-block-start:clamp(18px,2.5 * var(--viewport-width-unit),30px);
   border-collapse:collapse; font-size:var(--portfolio-body); line-height:1.25;
 }
 .stack-ratings tr { border-top:1px solid var(--rule) }
 .stack-ratings tr:last-child { border-bottom:1px solid var(--rule) }
-.stack-ratings th { width:100%; text-align:left; font-weight:650; overflow-wrap:anywhere }
-.stack-ratings th,.stack-ratings td { padding-block:10px }
-.stack-ratings td { padding-inline-start:12px }
+.stack-ratings th { text-align:left; font-weight:700; font-size:clamp(16px,1.2 * var(--viewport-width-unit),18px) }
+.stack-ratings th,.stack-ratings td { padding-block:clamp(9px,1.7 * var(--viewport-height-unit),17px) }
+.stack-ratings td { width:1%; padding-inline-start:14px }
 .rating-cells { display:flex; align-items:center; gap:5px }
 .rating-cell {
   display:block; flex:none; width:15px; height:15px;
@@ -485,10 +485,11 @@ main .slide :is(.front-stack,.project-stack li,.overview-period,.overview-period
   padding:0; border:0;
 }
 #skills .front-skill:last-child { margin-block-end:0 }
-@container portfolio-screen (width <= 740px) {
+@container portfolio-screen (width <= 1070px) {
   #skills { grid-template-columns:minmax(0,1fr); row-gap:28px }
-  #skills .front-skills-grid { padding-block-start:0 }
-  .stack-ratings th,.stack-ratings td { padding-block:8px }
+}
+@container portfolio-screen (width <= 660px) {
+  .stack-ratings th,.stack-ratings td { padding-block:12px }
 }
 
 
