@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="dark">
   <title>윤현준 · IT 서비스 엔지니어 포트폴리오</title>
 
-  <meta name="description" content="개발자 윤현준의 경험과 다섯 프로젝트. 검색, 관제, 금융, 여행, AI 낙서 인식의 구현과 검증 기록을 소개합니다.">
+  <meta name="description" content="개발자 윤현준의 경험과 다섯 프로젝트. 검색, 금융, 관제, 여행, AI 낙서 인식의 구현과 검증 기록을 소개합니다.">
   <link rel="stylesheet" href="assets/portfolio/deck.css">
   <link rel="stylesheet" href="assets/portfolio/site.css">
 </head>
@@ -16,7 +16,7 @@
       <a class="site-name" href="#cover">윤현준</a>
       <a class="menu-link" href="#projects" aria-haspopup="dialog">목차</a>
       <div class="chapter-links">
-        <a href="#skills">기술·경험</a><a href="#wikibiki-1">Wikibiki</a><a href="#eyesonu-1">EyesOnU</a><a href="#drawing-1">AI 낙서 인식</a><a href="#keyfin-1">KeyFin</a><a href="#yeodam-1">여담</a>
+        <a href="#skills">기술·경험</a><a href="#wikibiki-1">Wikibiki</a><a href="#keyfin-1">KeyFin</a><a href="#eyesonu-1">EyesOnU</a><a href="#yeodam-1">여담</a><a href="#drawing-1">AI 낙서 인식</a>
       </div>
       <a href="#contact" aria-haspopup="dialog">연락처</a>
     </div>
@@ -216,30 +216,6 @@
         <p class="contribution">검증 사례 문서를 분할하고 유사 사례 검색과 리랭킹 구현</p>
       </div>
     </a></li>
-    <li><a href="#eyesonu-1">
-      <img src="assets/portfolio/eyesonu-candidates.jpg" alt="CCTV 영상에서 관제자가 검토할 탐지 후보">
-      <div class="project-identity">
-        <strong>EyesOnU</strong>
-        <b class="index-stack">Spring Boot · MySQL · RabbitMQ</b>
-        <small>SSAFY AIoT 프로젝트</small>
-      </div>
-      <div class="project-intro">
-        <p>CCTV 영상에서 실종자 수색 후보와 이동 경로를 확인하는 관제 서비스</p>
-        <p class="contribution">팀장으로 관제 API를 개발하고 영상 분석을 비동기 처리로 전환</p>
-      </div>
-    </a></li>
-    <li><a href="#drawing-1">
-      <img class="drawing-preview" src="assets/portfolio/drawing-top1-preview.webp" alt="직접 그린 별과 첫 번째 예측 결과인 별 98.415%">
-      <div class="project-identity">
-        <strong>AI 낙서 인식</strong>
-        <b class="index-stack">PyTorch · Flask · JavaScript</b>
-        <small>아주대학교 AI 집중교육 프로젝트</small>
-      </div>
-      <div class="project-intro">
-        <p>그림을 그릴 때마다 AI가 예측 후보를 보여주는 웹 그림판</p>
-        <p class="contribution"> 획 좌표 전처리, 분류 모델 학습, 웹 그림판과 추론 API 연동</p>
-      </div>
-    </a></li>
     <li><a href="#keyfin-1">
       <img class="room-preview" src="assets/portfolio/keyfin-table-changed.jpg" alt="식비 예산 초과로 모습이 바뀐 식탁">
       <div class="project-identity">
@@ -252,6 +228,18 @@
         <p class="contribution">REST API 16개 구현과 Jenkins 배포 복구 구성</p>
       </div>
     </a></li>
+    <li><a href="#eyesonu-1">
+      <img src="assets/portfolio/eyesonu-candidates.jpg" alt="CCTV 영상에서 관제자가 검토할 탐지 후보">
+      <div class="project-identity">
+        <strong>EyesOnU</strong>
+        <b class="index-stack">Spring Boot · MySQL · RabbitMQ</b>
+        <small>SSAFY AIoT 프로젝트</small>
+      </div>
+      <div class="project-intro">
+        <p>CCTV 영상에서 실종자 수색 후보와 이동 경로를 확인하는 관제 서비스</p>
+        <p class="contribution">팀장으로 관제 API를 개발하고 영상 분석을 비동기 처리로 전환</p>
+      </div>
+    </a></li>
     <li><a href="#yeodam-1">
       <img src="assets/portfolio/yeodam-kanban-preview.webp" alt="장소 카드가 날짜별로 나열된 여행 일정 보드">
       <div class="project-identity">
@@ -262,6 +250,18 @@
       <div class="project-intro">
         <p>동행자와 AI 여행 일정을 함께 편집하는 여행 플래너</p>
         <p class="contribution">프론트엔드 리드로 일정 보드와 멤버별 편집 권한 구현</p>
+      </div>
+    </a></li>
+    <li><a href="#drawing-1">
+      <img class="drawing-preview" src="assets/portfolio/drawing-top1-preview.webp" alt="직접 그린 별과 첫 번째 예측 결과인 별 98.415%">
+      <div class="project-identity">
+        <strong>AI 낙서 인식</strong>
+        <b class="index-stack">PyTorch · Flask · JavaScript</b>
+        <small>아주대학교 AI 집중교육 프로젝트</small>
+      </div>
+      <div class="project-intro">
+        <p>그림을 그릴 때마다 AI가 예측 후보를 보여주는 웹 그림판</p>
+        <p class="contribution"> 획 좌표 전처리, 분류 모델 학습, 웹 그림판과 추론 API 연동</p>
       </div>
     </a></li>
   </ul>
@@ -280,85 +280,9 @@
         </ol><figure class="capture static-capture"><button class="enlarge" type="button" aria-label="검색 결과에서 연 사례 상세 확대"><img src="assets/portfolio/wikibiki-case.jpg" alt="검색 결과에서 사례 카드를 열어 세부 기록을 확인합니다."></button><figcaption><strong>검색 결과에서 연 사례 상세</strong></figcaption></figure></div></div></section>
 <section class="slide project-detail case-page" id="wikibiki-3" aria-labelledby="wikibiki-title-3" hidden="" data-project="wikibiki" data-step="3">
       <header><p class="project-label">Wikibiki</p><h1 id="wikibiki-title-3" tabindex="-1">현업 O/X 검토를 위한 평가 질문 후보 생성</h1></header><div class="case-layout reveal"><div class="case-copy"><section><h2>문제 상황</h2><p>검색 방식의 품질을 비교할 <strong>평가용 질문이 부족했습니다</strong>. 현업 담당자에게 처음부터 질문과 답을 작성하도록 요청하는 데는 부담이 있었습니다.</p></section><section><h2>해결 과정</h2><p>현업에 질문과 답변 작성을 요청했지만 회신을 받지 못해, 현업이 직접 작성해야 하는 부담을 줄일 방법을 찾았습니다.</p></section><section><h2>해결책</h2><ul><li>로컬 LLM으로 질문 후보를 직접 생성하고, <strong>실무자가 O/X로 검토</strong>하도록 제안했습니다.</li><li>이후 베타 사용 기록에서 데이터 집계·추출 수요를 확인하고 팀의 개발 목록에 반영했습니다.</li></ul></section><section><h2>결과</h2><p>팀은 실무자 검토를 거쳐 <strong>초기 질문을 약 30개</strong> 확보했습니다.</p></section></div><div class="case-material"><section class="proof"><h2>질문 후보 생성과 검토 결과</h2><ol><li><strong>약 600개</strong><b>생성한 질문 후보</b><span>로컬 LLM으로 직접 생성</span></li><li><strong>약 30개</strong><b>확보한 초기 질문</b><span>실무자 O/X 검토를 거친 팀 결과</span></li></ol><p class="method">질문 수는 후보 생성과 현업 검토의 규모를 나타냅니다.</p></section></div></div></section>
-<section class="slide project-overview" id="eyesonu-1" aria-labelledby="eyesonu-title-1" data-project="eyesonu" data-step="1" hidden="">
-      <div class="overview-layout reveal"><div class="scene-copy"><header>
-      <p class="project-number">02</p><ul class="project-stack" aria-label="대표 기술"><li>Spring Boot</li><li>MyBatis</li><li>MySQL</li><li>RabbitMQ</li><li>Vue 3</li><li>Tailscale</li></ul><h1 id="eyesonu-title-1" tabindex="-1">EyesOnU</h1>
-      <p class="project-summary">AI가 실종자 수색 후보를 선별하고, 관제자가 검토한 탐지 기록으로 동선을 확인하는 CCTV 관제 서비스입니다.</p>
-      <p class="overview-outcome">동일한 업로드 완료 요청 2건을 동시에 보냈을 때 <strong>녹화 메타데이터 1건만 저장됨</strong>을 확인</p></header>
-      <section class="overview-roles" aria-label="담당 역할"><h2>담당 역할 <span class="role-share">· 기여도 33%</span></h2><ul><li>팀장 겸 백엔드 개발</li><li>관제·영상 수집 API와 관리자·장비 인증을 구현하고 Vue 관제 화면과 연동</li><li>분석 요청 비동기화, 녹화 등록 동시성 검증, 배포 환경의 영상 접근 복구</li></ul></section><p class="kicker overview-period"><span class="sr">프로젝트 기간 </span><span>2026.07.06~2026.08.10</span></p></div><div class="overview-media media-two"><figure class="capture static-capture"><button class="enlarge" type="button" aria-label="실시간 CCTV 후보 검토 확대"><img src="assets/portfolio/eyesonu-candidates.jpg" alt="실시간 CCTV에서 탐지된 후보를 관제 화면에서 확인합니다."></button><figcaption><strong>실시간 CCTV 후보 검토</strong></figcaption></figure><figure class="capture static-capture"><button class="enlarge" type="button" aria-label="확정 탐지 기록의 동선 확인 확대"><img src="assets/portfolio/eyesonu-route.jpg" alt="관제자가 확인한 탐지 기록과 추정 동선을 지도에서 검토합니다."></button><figcaption><strong>확정 탐지 기록의 동선 확인</strong></figcaption></figure></div></div></section>
-<section class="slide project-detail case-page" id="eyesonu-2" aria-labelledby="eyesonu-title-2" hidden="" data-project="eyesonu" data-step="2">
-      <header><p class="project-label">EyesOnU</p><h1 id="eyesonu-title-2" tabindex="-1">녹화 영상 분석의 비동기 처리</h1></header><div class="case-layout reveal"><div class="case-copy"><section><h2>문제 상황</h2><p>중앙 서버가 AI 서버에 <strong>동기 HTTP 요청</strong>을 보내면 영상 분석이 끝날 때까지 관제 화면이 응답을 기다려야 했습니다.</p></section><section><h2>해결 과정</h2><p>Docker에서 RabbitMQ를 띄워 메시지 발행과 수신을 예제로 확인한 뒤 프로젝트에 적용했습니다.</p></section><section><h2>해결책</h2><ul><li>Spring Boot 중앙 API가 분석 조건을 <strong>RabbitMQ에 작업 메시지로 등록</strong>하도록 구현했습니다.</li><li>AI 워커는 큐에서 작업을 가져가 녹화 영상을 분석합니다. 관제 화면에서는 등록된 작업의 상태를 확인할 수 있습니다.</li></ul></section><section><h2>결과</h2><p>관제 화면에서 <strong>영상 분석이 끝나기 전에 작업 등록 결과</strong>를 확인할 수 있게 했습니다.</p></section></div><div class="case-material"><figure class="capture static-capture"><button class="enlarge" type="button" aria-label="분석 요청을 등록한 뒤 대기열에 표시된 작업 확대"><img src="assets/portfolio/eyesonu-recordings.jpg" alt="분석할 카메라와 기간을 지정하면 분석 작업이 등록됩니다."></button><figcaption><strong>분석 요청을 등록한 뒤 대기열에 표시된 작업</strong></figcaption></figure></div></div></section>
-<section class="slide project-detail case-page" id="eyesonu-3" aria-labelledby="eyesonu-title-3" hidden="" data-project="eyesonu" data-step="3">
-      <header><p class="project-label">EyesOnU</p><h1 id="eyesonu-title-3" tabindex="-1">동시 요청 2건에도 녹화 메타데이터 1건만 저장</h1></header><div class="case-layout reveal"><div class="case-copy"><section><h2>문제 상황</h2><p>업로드 완료 요청이 재시도되거나 동시에 도착하면 <strong>두 요청 모두 사전 조회를 통과</strong>해 같은 녹화 정보를 저장할 수 있었습니다.</p></section><section><h2>해결 과정</h2><p>같은 멱등키로 두 등록 요청을 동시에 실행하고, 내용이 같은 경우와 다른 경우를 나눠 검증했습니다.</p></section><section><h2>해결책</h2><p><strong>미디어 서버 ID와 멱등키를 복합 기본키로 지정</strong>했습니다. 같은 서버에서 같은 키와 내용으로 다시 요청하면 기존 녹화 식별자를 반환합니다.</p></section><section><h2>결과</h2><p>MySQL 동시성 테스트에서 신규 등록과 기존 결과 재응답이 각각 한 번 발생했고, <strong>녹화 메타데이터와 멱등 레코드는 각각 한 건만 저장</strong>됐습니다.</p></section></div><div class="case-material"><section class="proof"><h2>동일 요청의 동시성 테스트 결과</h2><ol><li><strong>2건</strong><b>동시에 전송한 완료 요청</b><span>같은 녹화 영상과 멱등키</span></li><li><strong>1건</strong><b>저장된 녹화 메타데이터</b><span>신규 등록 1건 · 재응답 1건</span></li></ol><p class="method">실제 MySQL을 사용하는 녹화 수집 동시성 테스트의 결과입니다.</p></section><aside class="code-slot" aria-labelledby="eyesonu-3-snippet"><h2 id="eyesonu-3-snippet">RecordingRegistrationConcurrencyTests.java</h2><p class="code-slot-label">85–102행</p><pre class="snippet-region" data-code-slot="eyesonu-3"><code>RecordingCreateRequest request = request(CAMERA_A, KEY_1, 0);
-
-List&lt;Object&gt; outcomes = concurrently(
-        () -&gt; service.create(principal, CAMERA_A, KEY_1, request),
-        () -&gt; service.create(principal, CAMERA_A, KEY_1, request));
-
-assertEquals(1, outcomes.stream()
-        .filter(RecordingCreateResult.class::isInstance)
-        .map(RecordingCreateResult.class::cast)
-        .filter(result -&gt; !result.duplicate())
-        .count(), () -&gt; "Unexpected outcomes: " + outcomes);
-assertEquals(1, outcomes.stream()
-        .filter(RecordingCreateResult.class::isInstance)
-        .map(RecordingCreateResult.class::cast)
-        .filter(RecordingCreateResult::duplicate)
-        .count(), () -&gt; "Unexpected outcomes: " + outcomes);
-assertDatabaseCounts(1, 1);</code></pre></aside></div></div></section>
-<section class="slide project-detail case-page architecture-page" id="eyesonu-4" aria-labelledby="eyesonu-title-4" hidden data-project="eyesonu" data-step="4">
-  <header><p class="project-label">EyesOnU</p><h1 id="eyesonu-title-4" tabindex="-1">현장 CCTV와 중앙 관제를 연결한 구조</h1></header>
-  <figure class="capture architecture-diagram reveal">
-    <button class="enlarge" type="button" aria-label="EyesOnU 전체 구조도 확대">
-      <svg class="architecture-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="EyesOnU 전체 구조도. 중앙 서버에서 Raspberry Pi 5 미디어 서버로 향하는 Tailscale HLS 조회 요청을 점선으로 표시했습니다.">
-        <image href="assets/portfolio/eyesonu-architecture.png" width="1280" height="720"/>
-      </svg>
-    </button>
-    <figcaption><strong>EyesOnU 전체 구조도</strong><span>점선은 개발 환경의 HLS 조회 요청 방향</span></figcaption>
-  </figure>
-  <div class="architecture-case case-copy reveal">
-    <section><h2>문제 상황</h2><p>로컬에서 재생되던 HLS 영상이 개발용 EC2에 배포한 뒤에는 열리지 않았습니다.</p></section>
-    <section><h2>해결 과정</h2><p>로컬과 EC2의 영상 접근 경로를 비교해 <strong>Pi 5가 있는 사설망에 EC2에서 직접 접근할 수 없음</strong>을 확인했습니다.</p></section><section><h2>해결책</h2><p>개발용 EC2의 <strong>Nginx가 Tailscale을 통해 Pi 5의 HLS 영상을 조회</strong>하도록 연결했습니다.</p></section>
-    <section><h2>결과</h2><p>개발용 EC2 <strong>배포 환경에서 현장 HLS 영상에 접근할 수 있음</strong>을 확인했습니다.</p></section>
-  </div>
-</section>
-
-<section class="slide project-overview" id="drawing-1" data-project="drawing" data-step="1" aria-labelledby="drawing-title" hidden>
-  <div class="overview-layout reveal"><div class="scene-copy"><header>
-    <p class="project-number">03</p><ul class="project-stack" aria-label="대표 기술"><li>PyTorch</li><li>Flask</li><li>JavaScript</li><li>Canvas</li></ul>
-    <h1 id="drawing-title" tabindex="-1">AI 낙서 인식</h1>
-    <p class="project-summary">그림을 한 획씩 그리면 AI가 무엇을 그리고 있는지 추측합니다. 그림판 아래에서 예측 후보 다섯 개와 각각의 확률을 확인할 수 있습니다.</p>
-    <p class="overview-outcome">
-      <strong>AJOU SOFTCON 우수상</strong> · 2024.12<br>
-      2026년 11월 사후 평가 · 동일 표본 640장 기준 1순위 정답률 <strong>1.72% → 74.22%</strong>
-    </p>
-    </header><section class="overview-roles"><h2>담당 역할</h2><ul><li>Quick, Draw!의 획 좌표를 모델 입력용 이미지로 전처리</li><li>PyTorch로 낙서 분류용 CNN 모델 학습</li><li>웹 그림판과 Flask 추론 API를 구현해 입력과 예측 화면 연결</li></ul></section><p class="kicker overview-period"><span class="sr">프로젝트 기간 </span><span>2024.09.04~2024.10.18</span></p></div>
-    <div class="overview-media media-one"><figure class="capture static-capture drawing-capture"><button class="enlarge" aria-label="별 낙서의 예측 후보 확대"><img src="assets/portfolio/drawing-prediction.png" alt="손으로 그린 별 아래에 예측 후보가 별, 눈송이, 에펠탑, 삼각형, 나침반 순으로 표시된 화면"></button><figcaption><strong>직접 그린 낙서의 1순위 예측 · 별 98.415%</strong></figcaption></figure></div>
-  </div>
-</section>
-<section class="slide project-detail case-page" id="drawing-2" data-project="drawing" data-step="2" aria-labelledby="drawing-case" hidden>
-  <header><p class="project-label">AI 낙서 인식</p><h1 id="drawing-case" tabindex="-1">획 좌표를 활용한 낙서 분류 정확도 개선</h1></header>
-  <div class="case-layout reveal"><div class="case-copy">
-    <section><h2>문제 상황</h2><p>완성한 캔버스를 PNG로 보내 축소하면, 평가한 그림 640개 중 모델의 <strong>첫 번째 예측이 정답인 그림은 11개</strong>였습니다.</p></section>
-    <section><h2>해결 과정</h2><p>프로젝트 종료 후인 <strong>2026년 11월 19일</strong>에 같은 그림을 Chrome에서 재생했습니다. 모델 가중치를 고정하고 캔버스 축소 방식과 획 좌표 방식의 결과를 비교했습니다.</p></section>
-    <section><h2>해결책</h2><p>브라우저에서 획 좌표를 보내고, <strong>서버가 점 사이를 선으로 이어 64×64 이진 이미지를 만든</strong> 뒤 모델에 전달했습니다.</p></section>
-    <section><h2>결과</h2><p>획 좌표로 입력을 구성하자 같은 640장 중 475장을 첫 번째 후보로 맞혔습니다. <strong>1순위 정답률은 72.5%p 올랐습니다.</strong></p></section>
-  </div><div class="case-material">
-    <figure class="capture static-capture">
-      <button class="enlarge" type="button" aria-label="획 좌표 전처리와 예측 응답 예시 확대">
-        <img class="architecture-art drawing-art" src="assets/portfolio/drawing-inference.svg"
-             alt="획이 끝날 때마다 그림판이 누적 좌표를 전송합니다. 서버는 같은 획의 점을 이어 64×64 이진 이미지로 만들고, PyTorch 모델이 예측한 상위 5개 후보와 확률을 그림판에 반환합니다.">
-      </button>
-      <figcaption><strong>획 좌표 전처리와 예측 응답 예시</strong></figcaption>
-    </figure>
-    <section class="comparison"><h2>완성 그림의 1순위 정답률</h2>
-    <dl><div><dt>캔버스 PNG</dt><dd>1.72<span>%</span><small>11 / 640개</small></dd></div><div><dt>획 좌표</dt><dd>74.22<span>%</span><small>475 / 640개</small></dd></div></dl>
-    <p>Quick, Draw! 32개 분류에서 각 20장을 평가했습니다. 이 표본과 학습 데이터의 중복 여부는 확인되지 않았습니다.</p>
-  </section></div></div>
-</section>
     <section class="slide project-overview" id="keyfin-1" aria-labelledby="keyfin-title-1" data-project="keyfin" data-step="1" hidden="">
       <div class="overview-layout reveal"><div class="scene-copy"><header>
-      <p class="project-number">04</p><ul class="project-stack" aria-label="대표 기술"><li>Spring Boot</li><li>MySQL</li><li>Jenkins</li><li>FCM</li><li>React Native Skia</li><li>Blender</li></ul><h1 id="keyfin-title-1" tabindex="-1">KeyFin</h1>
+      <p class="project-number">02</p><ul class="project-stack" aria-label="대표 기술"><li>Spring Boot</li><li>MySQL</li><li>Jenkins</li><li>FCM</li><li>React Native Skia</li><li>Blender</li></ul><h1 id="keyfin-title-1" tabindex="-1">KeyFin</h1>
       <p class="project-summary">카테고리별 예산 관리와 금융 코칭을 방 꾸미기에 연결한 모바일 서비스입니다.</p>
       <a class="design-link" href="#keyfin-4">백엔드 인프라와 ERD 보기 <span aria-hidden="true">→</span></a></header>
       <section class="overview-roles" aria-label="담당 역할"><h2>담당 역할 <span class="role-share">· 기여도 30%</span></h2><ul><li>가구·코인·알림 등 REST API 16개 구현</li><li>Jenkins 병합 전후 검증과 배포 복구, FCM 알림 발송 기반 구성</li><li>예산 초과의 방 화면 반영, Blender 가구 에셋 제작</li></ul></section><p class="kicker overview-period"><span class="sr">프로젝트 기간 </span><span>2026.08.18~2026.09.28</span></p></div><div class="overview-media media-two"><figure class="capture static-capture"><button class="enlarge" type="button" aria-label="소비 카테고리 선택 확대"><img src="assets/portfolio/keyfin-categories.jpg" alt="거래에 적용할 소비 카테고리를 고릅니다."></button><figcaption><strong>소비 카테고리 선택</strong></figcaption></figure><figure class="capture static-capture"><button class="enlarge" type="button" aria-label="식비 초과 상태가 반영된 방 확대"><img src="assets/portfolio/keyfin-room.jpg" alt="안내를 닫아도 식탁 이미지에 초과 상태가 표시됩니다."></button><figcaption><strong>식비 초과 상태가 반영된 방</strong></figcaption></figure></div></div></section>
@@ -473,10 +397,53 @@ fi</code></pre></aside></div></div></section>
     </figure>
   </div>
 </section>
+<section class="slide project-overview" id="eyesonu-1" aria-labelledby="eyesonu-title-1" data-project="eyesonu" data-step="1" hidden="">
+      <div class="overview-layout reveal"><div class="scene-copy"><header>
+      <p class="project-number">03</p><ul class="project-stack" aria-label="대표 기술"><li>Spring Boot</li><li>MyBatis</li><li>MySQL</li><li>RabbitMQ</li><li>Vue 3</li><li>Tailscale</li></ul><h1 id="eyesonu-title-1" tabindex="-1">EyesOnU</h1>
+      <p class="project-summary">AI가 실종자 수색 후보를 선별하고, 관제자가 검토한 탐지 기록으로 동선을 확인하는 CCTV 관제 서비스입니다.</p>
+      <p class="overview-outcome">동일한 업로드 완료 요청 2건을 동시에 보냈을 때 <strong>녹화 메타데이터 1건만 저장됨</strong>을 확인</p></header>
+      <section class="overview-roles" aria-label="담당 역할"><h2>담당 역할 <span class="role-share">· 기여도 33%</span></h2><ul><li>팀장 겸 백엔드 개발</li><li>관제·영상 수집 API와 관리자·장비 인증을 구현하고 Vue 관제 화면과 연동</li><li>분석 요청 비동기화, 녹화 등록 동시성 검증, 배포 환경의 영상 접근 복구</li></ul></section><p class="kicker overview-period"><span class="sr">프로젝트 기간 </span><span>2026.07.06~2026.08.10</span></p></div><div class="overview-media media-two"><figure class="capture static-capture"><button class="enlarge" type="button" aria-label="실시간 CCTV 후보 검토 확대"><img src="assets/portfolio/eyesonu-candidates.jpg" alt="실시간 CCTV에서 탐지된 후보를 관제 화면에서 확인합니다."></button><figcaption><strong>실시간 CCTV 후보 검토</strong></figcaption></figure><figure class="capture static-capture"><button class="enlarge" type="button" aria-label="확정 탐지 기록의 동선 확인 확대"><img src="assets/portfolio/eyesonu-route.jpg" alt="관제자가 확인한 탐지 기록과 추정 동선을 지도에서 검토합니다."></button><figcaption><strong>확정 탐지 기록의 동선 확인</strong></figcaption></figure></div></div></section>
+<section class="slide project-detail case-page" id="eyesonu-2" aria-labelledby="eyesonu-title-2" hidden="" data-project="eyesonu" data-step="2">
+      <header><p class="project-label">EyesOnU</p><h1 id="eyesonu-title-2" tabindex="-1">녹화 영상 분석의 비동기 처리</h1></header><div class="case-layout reveal"><div class="case-copy"><section><h2>문제 상황</h2><p>중앙 서버가 AI 서버에 <strong>동기 HTTP 요청</strong>을 보내면 영상 분석이 끝날 때까지 관제 화면이 응답을 기다려야 했습니다.</p></section><section><h2>해결 과정</h2><p>Docker에서 RabbitMQ를 띄워 메시지 발행과 수신을 예제로 확인한 뒤 프로젝트에 적용했습니다.</p></section><section><h2>해결책</h2><ul><li>Spring Boot 중앙 API가 분석 조건을 <strong>RabbitMQ에 작업 메시지로 등록</strong>하도록 구현했습니다.</li><li>AI 워커는 큐에서 작업을 가져가 녹화 영상을 분석합니다. 관제 화면에서는 등록된 작업의 상태를 확인할 수 있습니다.</li></ul></section><section><h2>결과</h2><p>관제 화면에서 <strong>영상 분석이 끝나기 전에 작업 등록 결과</strong>를 확인할 수 있게 했습니다.</p></section></div><div class="case-material"><figure class="capture static-capture"><button class="enlarge" type="button" aria-label="분석 요청을 등록한 뒤 대기열에 표시된 작업 확대"><img src="assets/portfolio/eyesonu-recordings.jpg" alt="분석할 카메라와 기간을 지정하면 분석 작업이 등록됩니다."></button><figcaption><strong>분석 요청을 등록한 뒤 대기열에 표시된 작업</strong></figcaption></figure></div></div></section>
+<section class="slide project-detail case-page" id="eyesonu-3" aria-labelledby="eyesonu-title-3" hidden="" data-project="eyesonu" data-step="3">
+      <header><p class="project-label">EyesOnU</p><h1 id="eyesonu-title-3" tabindex="-1">동시 요청 2건에도 녹화 메타데이터 1건만 저장</h1></header><div class="case-layout reveal"><div class="case-copy"><section><h2>문제 상황</h2><p>업로드 완료 요청이 재시도되거나 동시에 도착하면 <strong>두 요청 모두 사전 조회를 통과</strong>해 같은 녹화 정보를 저장할 수 있었습니다.</p></section><section><h2>해결 과정</h2><p>같은 멱등키로 두 등록 요청을 동시에 실행하고, 내용이 같은 경우와 다른 경우를 나눠 검증했습니다.</p></section><section><h2>해결책</h2><p><strong>미디어 서버 ID와 멱등키를 복합 기본키로 지정</strong>했습니다. 같은 서버에서 같은 키와 내용으로 다시 요청하면 기존 녹화 식별자를 반환합니다.</p></section><section><h2>결과</h2><p>MySQL 동시성 테스트에서 신규 등록과 기존 결과 재응답이 각각 한 번 발생했고, <strong>녹화 메타데이터와 멱등 레코드는 각각 한 건만 저장</strong>됐습니다.</p></section></div><div class="case-material"><section class="proof"><h2>동일 요청의 동시성 테스트 결과</h2><ol><li><strong>2건</strong><b>동시에 전송한 완료 요청</b><span>같은 녹화 영상과 멱등키</span></li><li><strong>1건</strong><b>저장된 녹화 메타데이터</b><span>신규 등록 1건 · 재응답 1건</span></li></ol><p class="method">실제 MySQL을 사용하는 녹화 수집 동시성 테스트의 결과입니다.</p></section><aside class="code-slot" aria-labelledby="eyesonu-3-snippet"><h2 id="eyesonu-3-snippet">RecordingRegistrationConcurrencyTests.java</h2><p class="code-slot-label">85–102행</p><pre class="snippet-region" data-code-slot="eyesonu-3"><code>RecordingCreateRequest request = request(CAMERA_A, KEY_1, 0);
+
+List&lt;Object&gt; outcomes = concurrently(
+        () -&gt; service.create(principal, CAMERA_A, KEY_1, request),
+        () -&gt; service.create(principal, CAMERA_A, KEY_1, request));
+
+assertEquals(1, outcomes.stream()
+        .filter(RecordingCreateResult.class::isInstance)
+        .map(RecordingCreateResult.class::cast)
+        .filter(result -&gt; !result.duplicate())
+        .count(), () -&gt; "Unexpected outcomes: " + outcomes);
+assertEquals(1, outcomes.stream()
+        .filter(RecordingCreateResult.class::isInstance)
+        .map(RecordingCreateResult.class::cast)
+        .filter(RecordingCreateResult::duplicate)
+        .count(), () -&gt; "Unexpected outcomes: " + outcomes);
+assertDatabaseCounts(1, 1);</code></pre></aside></div></div></section>
+<section class="slide project-detail case-page architecture-page" id="eyesonu-4" aria-labelledby="eyesonu-title-4" hidden data-project="eyesonu" data-step="4">
+  <header><p class="project-label">EyesOnU</p><h1 id="eyesonu-title-4" tabindex="-1">현장 CCTV와 중앙 관제를 연결한 구조</h1></header>
+  <figure class="capture architecture-diagram reveal">
+    <button class="enlarge" type="button" aria-label="EyesOnU 전체 구조도 확대">
+      <svg class="architecture-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="EyesOnU 전체 구조도. 중앙 서버에서 Raspberry Pi 5 미디어 서버로 향하는 Tailscale HLS 조회 요청을 점선으로 표시했습니다.">
+        <image href="assets/portfolio/eyesonu-architecture.png" width="1280" height="720"/>
+      </svg>
+    </button>
+    <figcaption><strong>EyesOnU 전체 구조도</strong><span>점선은 개발 환경의 HLS 조회 요청 방향</span></figcaption>
+  </figure>
+  <div class="architecture-case case-copy reveal">
+    <section><h2>문제 상황</h2><p>로컬에서 재생되던 HLS 영상이 개발용 EC2에 배포한 뒤에는 열리지 않았습니다.</p></section>
+    <section><h2>해결 과정</h2><p>로컬과 EC2의 영상 접근 경로를 비교해 <strong>Pi 5가 있는 사설망에 EC2에서 직접 접근할 수 없음</strong>을 확인했습니다.</p></section><section><h2>해결책</h2><p>개발용 EC2의 <strong>Nginx가 Tailscale을 통해 Pi 5의 HLS 영상을 조회</strong>하도록 연결했습니다.</p></section>
+    <section><h2>결과</h2><p>개발용 EC2 <strong>배포 환경에서 현장 HLS 영상에 접근할 수 있음</strong>을 확인했습니다.</p></section>
+  </div>
+</section>
+
 <section class="slide project-overview" id="yeodam-1" data-project="yeodam" data-step="1" aria-labelledby="yeodam-title" hidden>
   <div class="overview-layout reveal">
     <div class="scene-copy"><header>
-      <p class="project-number">05</p><ul class="project-stack" aria-label="대표 기술"><li>Vue 3</li><li>Vite</li><li>Spring Security</li><li>Redis</li></ul>
+      <p class="project-number">04</p><ul class="project-stack" aria-label="대표 기술"><li>Vue 3</li><li>Vite</li><li>Spring Security</li><li>Redis</li></ul>
       <h1 id="yeodam-title" tabindex="-1">여담</h1>
       <p class="project-summary">함께 고른 여행지로 AI 일정 초안을 만들고, 동행자와 같은 보드에서 방문 날짜와 순서를 조정하는 여행 플래너입니다.</p>
     </header><section class="overview-roles"><h2>담당 역할 <span class="role-share">· 기여도 50%</span></h2><ul><li>프론트엔드 리드로 여행 생성, 장소 선택, 일정 보드 구현</li><li>Spring Security·JWT 인증과 Redis를 이용한 토큰 재발급 구현</li><li>여행방 관리자·편집자·조회자 권한에 따른 멤버 관리 구현</li></ul></section>
@@ -499,6 +466,39 @@ fi</code></pre></aside></div></div></section>
     <p>커밋 <code>b4e898b</code> 전후의 동일한 화면 경로 12개를 비교했습니다. 리다이렉트 경로는 집계에서 제외했습니다.</p>
   </section></div></div>
 </section>
+<section class="slide project-overview" id="drawing-1" data-project="drawing" data-step="1" aria-labelledby="drawing-title" hidden>
+  <div class="overview-layout reveal"><div class="scene-copy"><header>
+    <p class="project-number">05</p><ul class="project-stack" aria-label="대표 기술"><li>PyTorch</li><li>Flask</li><li>JavaScript</li><li>Canvas</li></ul>
+    <h1 id="drawing-title" tabindex="-1">AI 낙서 인식</h1>
+    <p class="project-summary">그림을 한 획씩 그리면 AI가 무엇을 그리고 있는지 추측합니다. 그림판 아래에서 예측 후보 다섯 개와 각각의 확률을 확인할 수 있습니다.</p>
+    <p class="overview-outcome">
+      <strong>AJOU SOFTCON 우수상</strong> · 2024.12<br>
+      2026년 11월 사후 평가 · 동일 표본 640장 기준 1순위 정답률 <strong>1.72% → 74.22%</strong>
+    </p>
+    </header><section class="overview-roles"><h2>담당 역할</h2><ul><li>Quick, Draw!의 획 좌표를 모델 입력용 이미지로 전처리</li><li>PyTorch로 낙서 분류용 CNN 모델 학습</li><li>웹 그림판과 Flask 추론 API를 구현해 입력과 예측 화면 연결</li></ul></section><p class="kicker overview-period"><span class="sr">프로젝트 기간 </span><span>2024.09.04~2024.10.18</span></p></div>
+    <div class="overview-media media-one"><figure class="capture static-capture drawing-capture"><button class="enlarge" aria-label="별 낙서의 예측 후보 확대"><img src="assets/portfolio/drawing-prediction.png" alt="손으로 그린 별 아래에 예측 후보가 별, 눈송이, 에펠탑, 삼각형, 나침반 순으로 표시된 화면"></button><figcaption><strong>직접 그린 낙서의 1순위 예측 · 별 98.415%</strong></figcaption></figure></div>
+  </div>
+</section>
+<section class="slide project-detail case-page" id="drawing-2" data-project="drawing" data-step="2" aria-labelledby="drawing-case" hidden>
+  <header><p class="project-label">AI 낙서 인식</p><h1 id="drawing-case" tabindex="-1">획 좌표를 활용한 낙서 분류 정확도 개선</h1></header>
+  <div class="case-layout reveal"><div class="case-copy">
+    <section><h2>문제 상황</h2><p>완성한 캔버스를 PNG로 보내 축소하면, 평가한 그림 640개 중 모델의 <strong>첫 번째 예측이 정답인 그림은 11개</strong>였습니다.</p></section>
+    <section><h2>해결 과정</h2><p>프로젝트 종료 후인 <strong>2026년 11월 19일</strong>에 같은 그림을 Chrome에서 재생했습니다. 모델 가중치를 고정하고 캔버스 축소 방식과 획 좌표 방식의 결과를 비교했습니다.</p></section>
+    <section><h2>해결책</h2><p>브라우저에서 획 좌표를 보내고, <strong>서버가 점 사이를 선으로 이어 64×64 이진 이미지를 만든</strong> 뒤 모델에 전달했습니다.</p></section>
+    <section><h2>결과</h2><p>획 좌표로 입력을 구성하자 같은 640장 중 475장을 첫 번째 후보로 맞혔습니다. <strong>1순위 정답률은 72.5%p 올랐습니다.</strong></p></section>
+  </div><div class="case-material">
+    <figure class="capture static-capture">
+      <button class="enlarge" type="button" aria-label="획 좌표 전처리와 예측 응답 예시 확대">
+        <img class="architecture-art drawing-art" src="assets/portfolio/drawing-inference.svg"
+             alt="획이 끝날 때마다 그림판이 누적 좌표를 전송합니다. 서버는 같은 획의 점을 이어 64×64 이진 이미지로 만들고, PyTorch 모델이 예측한 상위 5개 후보와 확률을 그림판에 반환합니다.">
+      </button>
+      <figcaption><strong>획 좌표 전처리와 예측 응답 예시</strong></figcaption>
+    </figure>
+    <section class="comparison"><h2>완성 그림의 1순위 정답률</h2>
+    <dl><div><dt>캔버스 PNG</dt><dd>1.72<span>%</span><small>11 / 640개</small></dd></div><div><dt>획 좌표</dt><dd>74.22<span>%</span><small>475 / 640개</small></dd></div></dl>
+    <p>Quick, Draw! 32개 분류에서 각 20장을 평가했습니다. 이 표본과 학습 데이터의 중복 여부는 확인되지 않았습니다.</p>
+  </section></div></div>
+</section>
     </main>
     <p class="sr" id="announcement" aria-live="polite"></p>
   </div>
@@ -516,7 +516,7 @@ fi</code></pre></aside></div></div></section>
     <ul class="contact-list"><li><a href="mailto:triplenieun@gmail.com">triplenieun@gmail.com</a></li><li><a href="https://github.com/triplenieun">GitHub · triplenieun</a></li><li><a href="https://www.linkedin.com/in/triplenieun/">LinkedIn · triplenieun</a></li></ul>
   </dialog>
   <nav class="page-bar" aria-label="장 이동"><div class="bar-inner"><button id="prev" aria-label="이전 장">← 이전</button><span id="page-count"></span><button id="next" aria-label="다음 장">다음 →</button></div></nav>
-  <template id="source-project-list"><p>Wikibiki 검색 결과, EyesOnU 실시간 후보, KeyFin 식비 예산 초과, 여담 날짜별 협업 칸반 시연 및 직접 그린 별의 실제 추론 화면입니다. 개인 기여도는 현대오토에버 지원서에 기재한 본인 평가입니다.</p></template>
+  <template id="source-project-list"><p>Wikibiki 검색 결과, KeyFin 식비 예산 초과, EyesOnU 실시간 후보, 여담 날짜별 협업 칸반 시연 및 직접 그린 별의 실제 추론 화면입니다. 개인 기여도는 현대오토에버 지원서에 기재한 본인 평가입니다.</p></template>
   <template id="source-yeodam-1"><p>여담 프로젝트 일정표, 여행방 역할 모델, 여행 일정 보드와 멤버 관리 시연. 개인 기여도 50%는 현대오토에버 지원서의 프로젝트 경력에 기재한 본인 평가입니다.</p></template>
   <template id="source-yeodam-2"><p>커밋 b4e898b와 부모 커밋의 Vue 라우터 및 Vite 프록시 설정 비교.</p></template>
   <template id="source-drawing-1"><p>Guess or Learn!의 웹 그림판, Flask 추론 API, PyTorch 모델. 캡처는 실제 모델이 별 낙서를 분류한 화면입니다. 2024년 12월 4일 AJOU SOFTCON 우수상 수상 기록은 세메스 지원서 3쪽, 2026년 11월 19일 사후 평가 수치는 브라우저 벤치마크 보고서를 기준으로 했습니다.</p></template>
